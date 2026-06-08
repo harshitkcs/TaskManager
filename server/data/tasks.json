@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1780913341792",
+    "title": "completet react frontend integration",
+    "description": "connect all axios api call with the backend express",
+    "dueDate": "2026-01-08",
+    "completed": true,
+    "createdAt": "2026-06-08T10:09:01.792Z"
+  },
+  {
+    "id": "1780913417355",
+    "title": "fix cors issues in server",
+    "description": "fix the issues on server",
+    "dueDate": "2026-06-01",
+    "completed": false,
+    "createdAt": "2026-06-08T10:10:17.355Z"
+  }
+]
